@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BREND MARKETPLACE KYY — Berita Teknologi & Toko Source Code</title>
+<meta name="description" content="Portal berita teknologi & AI plus toko source code, script, dan template siap pakai. Auto delivery, pembayaran QRIS.">
+<link rel="canonical" href="https://domainanda.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BREND MARKETPLACE KYY">
+<meta property="og:title" content="BREND MARKETPLACE KYY — Berita Teknologi & Toko Source Code">
+<meta property="og:description" content="Berita teknologi & AI + marketplace source code dengan auto delivery.">
+<meta property="og:image" content="https://domainanda.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Archivo+Black&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"BREND MARKETPLACE KYY","url":"https://domainanda.com/"}
+</script>
+<!-- AdSense: aktifkan setelah disetujui
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX" crossorigin="anonymous"></script> -->
+</head>
+<body>
+
+<div class="ticker" aria-label="Berita terbaru"><div class="ticker-track" id="ticker"></div></div>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="#/" class="logo" aria-label="Beranda">BREND<span>KYY</span></a>
+    <nav class="nav" id="nav" aria-label="Menu utama">
+      <a href="#berita">Berita</a>
+      <a href="#store">Store</a>
+      <a href="#langganan">Langganan</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="actions">
+      <button class="btn sm" id="cartBtn" aria-label="Keranjang">KERANJANG <b id="cartCount">0</b></button>
+      <button class="btn sm burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero" id="top">
+    <article class="card hero-main" id="heroMain"></article>
+    <div class="hero-side" id="heroSide"></div>
+  </section>
+
+  <section class="wrap" id="berita">
+    <div class="sec-head">
+      <h2>BERITA TEKNOLOGI & AI</h2>
+      <input type="search" id="search" class="input" placeholder="Cari artikel / produk…" aria-label="Cari">
+    </div>
+    <div class="chips" id="cats" role="tablist"></div>
+    <div class="grid" id="newsGrid"></div>
+  </section>
+
+  <div class="wrap"><aside class="ad-slot" aria-label="Iklan"><small>IKLAN</small>
+    <!-- Ganti dengan <ins class="adsbygoogle" ...> -->
+    <div class="ad-box">Slot Iklan 728×90 / Responsif</div></aside></div>
+
+  <section class="wrap" id="store">
+    <div class="sec-head">
+      <h2>DIGITAL STORE <span class="tag red">SOURCE CODE</span></h2>
+      <select id="sort" class="input" aria-label="Urutkan">
+        <option value="new">Terbaru</option>
+        <option value="low">Harga Termurah</option>
+        <option value="high">Harga Termahal</option>
+      </select>
+    </div>
+    <div class="chips" id="ptypes"></div>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <section class="wrap" id="langganan">
+    <form class="card promo" id="subForm">
+      <div><h2>DAPAT PROMO & BERITA PILIHAN</h2><p>Gabung newsletter. Tanpa spam, bisa berhenti kapan saja.</p></div>
+      <div class="row"><input type="email" class="input" id="subEmail" placeholder="email@kamu.com" required>
+      <button class="btn red" type="submit">GABUNG</button></div>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer" id="kontak">
+  <div class="wrap foot">
+    <div><div class="logo">BREND<span>KYY</span></div><p>Berita teknologi & marketplace source code.</p></div>
+    <div><h3>KONTAK</h3>
+      <a href="https://wa.me/6287744888536" target="_blank" rel="noopener">WhatsApp 6287744888536</a>
+      <a href="https://instagram.com/kynich01" target="_blank" rel="noopener">Instagram @kynich01</a>
+      <a href="https://t.me/kalzxforhigh2" target="_blank" rel="noopener">Telegram @kalzxforhigh2</a>
+      <a href="mailto:ikallstoreee@gmail.com">ikallstoreee@gmail.com</a></div>
+    <div><h3>INFO</h3><a href="#">Syarat & Ketentuan</a><a href="#">Kebijakan Privasi</a><a href="sitemap.xml">Sitemap</a></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> BREND MARKETPLACE KYY</div>
+</footer>
+
+<!-- Modal artikel / produk -->
+<div class="overlay" id="overlay" hidden>
+  <div class="modal card" role="dialog" aria-modal="true" id="modal">
+    <button class="btn sm close" id="closeModal" aria-label="Tutup">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<!-- Keranjang -->
+<aside class="drawer" id="drawer" aria-label="Keranjang" aria-hidden="true">
+  <div class="drawer-head"><h2>KERANJANG</h2><button class="btn sm" id="closeCart">✕</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>TOTAL</span><b id="cartTotal">Rp0</b></div>
+    <button class="btn red block" id="checkoutBtn">CHECKOUT</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
